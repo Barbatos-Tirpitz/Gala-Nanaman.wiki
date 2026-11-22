@@ -1,13 +1,13 @@
 # Gala-Nanaman Technical Wiki
 
 This source-controlled wiki documents the current implementation for developers.
-The [README](../../README.md) is the high-level product and implementation
+The [README](README.md) is the high-level product and implementation
 overview; these pages describe code boundaries, data flow, and operational
 behavior. Update the relevant page when changing the behavior it documents.
 
 ## Pages
 
-- [Architecture](Architecture.md) — app startup, repository selection, and module boundaries.
+- [Architecture](https://github.com/Barbatos-Tirpitz/Gala-Nanaman/wiki/Architecture) — app startup, repository selection, and module boundaries.
 - [Data Model and Validation](Data-Model-and-Validation.md) — trip records, Firestore layout, and validation layers.
 - [Authentication and Security](Authentication-and-Security.md) — identity, authorization, secrets, and trust boundaries.
 - [Offline and Local Storage](Offline-and-Local-Storage.md) — PWA shell, trip snapshots, map cache, and device-local data.
