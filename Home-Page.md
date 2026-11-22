@@ -1,7 +1,7 @@
 # Gala-Nanaman Technical Wiki
 
 This source-controlled wiki documents the current implementation for developers.
-The [README](README.md) is the high-level product and implementation
+The [README](https://github.com/Barbatos-Tirpitz/Gala-Nanaman/blob/main/README.md) is the high-level product and implementation
 overview; these pages describe code boundaries, data flow, and operational
 behavior. Update the relevant page when changing the behavior it documents.
 
